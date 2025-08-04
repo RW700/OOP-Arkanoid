@@ -1,0 +1,5 @@
+{
+    "java.checkstyle.configuration": "${workspaceFolder}/biuoop.xml",
+    "java.project.referencedLibraries": ["**/*.jar"],
+    "java.compile.nullAnalysis.mode": "automatic"
+}
